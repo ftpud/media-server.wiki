@@ -1,0 +1,40 @@
+Personal config
+
+
+ PATH="$HOME/bin:$PATH"
+ export PKG_CONFIG_PATH="/root/ffmpeg_build/lib/pkgconfig:/opt/intel/mediasdk/lib/pkgconfig" 
+ ./configure \
+ --pkg-config-flags="--static" \
+ --prefix="/root/bin" \
+ --bindir="/root/bin" \
+ --extra-cflags="-I/root/bin/include" \
+ --extra-ldflags="-L/root/bin/lib" \
+ --extra-cflags="-I/opt/intel/mediasdk/include" \
+ --extra-ldflags="-L/opt/intel/mediasdk/lib" \
+ --extra-ldflags="-L/opt/intel/mediasdk/plugins" \
+ --enable-libvpl \
+ --enable-vaapi \
+ --disable-debug \
+ --enable-libass \
+ --enable-libsrt \
+ --enable-libvorbis \
+ --enable-libdrm \
+ --enable-gpl \
+ --cpu=native \
+ --enable-libfdk-aac \
+ --enable-libx264 \
+ --enable-pic \
+ --enable-openssl \
+ --enable-libfreetype \
+ --extra-libs="-lpthread -lm -lz -ldl" \
+ --enable-nonfree \
+ --enable-libx265 \
+ --enable-libharfbuzz \
+ --enable-libdav1d
+
+
+Compilation guides:
+
+https://trac.ffmpeg.org/wiki/CompilationGuide/Ubuntu
+
+https://superuser.com/questions/1428442/using-ffmpeg-to-encode-a-video-to-h264-using-intel-quicksync
